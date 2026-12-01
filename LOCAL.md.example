@@ -1,0 +1,22 @@
+# LOCAL.md.example — machine-specific paths (TEMPLATE)
+#
+# Copy to LOCAL.md on each machine, fill in, and DO NOT COMMIT it
+# (add LOCAL.md to your global gitignore). The core standards stay
+# environment-agnostic; only this file knows about your machine.
+
+## Canonical clone
+- Clone URL:  git@github.com:EcstaticTech/ronlab-standards.git
+- Local path: <where you keep it, e.g. your projects drive>
+
+## Agent skill wiring (per machine)
+- <Agent or IDE name>: <how it reaches skills/ — symlink, junction, mount, or plain path>
+- <Second agent>: <same>
+Example (Windows junction, elevated prompt):
+    mklink /D "<agent skills dir>" "<local path>\skills"
+Example (WSL / Linux):
+    ln -s <local path> ~/.agents/skills
+
+## Notes
+- One clone, many views. Never copy the repo per agent; link or mount it.
+- If a machine is borrowed or temporary, web-fetch AGENTS.md by URL instead of cloning:
+  https://raw.githubusercontent.com/EcstaticTech/ronlab-standards/main/AGENTS.md
