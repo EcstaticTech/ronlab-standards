@@ -14,8 +14,10 @@ personal directories. Machine-specific locations live in `LOCAL.md` (not committ
 
 ## Hard rules
 
-- **Defer ambiguity.** If a decision from the owner would change the outcome, append the
-  question to the open-questions section of the relevant project `AGENTS.md` and stop. Do not guess.
+- **Defer ambiguity.** If a decision from the owner would change the outcome, worker
+  agents report the question to their manager agent for batched resolution. Only the
+  manager writes to the open-questions section of the relevant project `AGENTS.md` or
+  asks the owner directly. Do not guess.
 - **One governance file per project.** A project carries exactly one `AGENTS.md`
   (one-page budget, ~60 lines). Content that outgrows it belongs here, in the standards repo.
 - **Point, do not restate.** Project `AGENTS.md` files reference this repo by URL.

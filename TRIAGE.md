@@ -4,8 +4,9 @@ Five questions, in order, for routing any incoming item: a new idea, an issue, a
 freelance request, a homelab task. Each answer routes the item; stop at the first match.
 
 1. **Ambiguous?** Would a decision from the owner change the outcome?
-   → Append to the open-questions section of the relevant project AGENTS.md. Wait. This
-   rule comes first and overrides everything below.
+   → Worker agents report the question to their manager for batched resolution; only the
+   manager writes to the open-questions section of the relevant project AGENTS.md or
+   asks the owner directly. This rule comes first and overrides everything below.
 2. **Public surface?** Does it touch `ronlab.site`, `dev.ronlab.site/<slug>`, the GitHub
    profile, or a client deliverable?
    → Style rules apply at full strength: tokens, required sections, unslop pass. If it is

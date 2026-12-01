@@ -10,8 +10,8 @@ apply to marketing copy on an app's own landing page, where the app's voice wins
 Write as **ron** (first person, plural "we" is fine for the operation). Professional
 with personality: dry, direct, occasionally informal, never cute. Mildly anonymized at
 a glance — use the moniker **ron** or the handle **EcstaticTech**; never real names,
-employers, or locations tied to identity. Formal relationships land on the dev/GitHub
-surface; personal ones on `ronlab.site`. Tone supports the anti-average rule: specific
+employers, or locations tied to identity. `ronlab.site` is personal-first while still
+subject to brand rules; `dev.ronlab.site` and GitHub are formal-first. Tone supports the anti-average rule: specific
 over generic, plain over polished, examples over adjectives.
 
 ## 2. Sentence rules

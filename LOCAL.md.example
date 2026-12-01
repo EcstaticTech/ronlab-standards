@@ -13,8 +13,11 @@
 - <Second agent>: <same>
 Example (Windows junction, elevated prompt):
     mklink /D "<agent skills dir>" "<local path>\skills"
+Example (Antigravity global or workspace skills):
+    mklink /D "%USERPROFILE%\.gemini\antigravity\skills\unslop-ui" "<local path>\skills\unslop-ui"
+    mklink /D "<project>\.agents\skills\unslop-ui" "<local path>\skills\unslop-ui"
 Example (WSL / Linux):
-    ln -s <local path> ~/.agents/skills
+    ln -s <local path>/skills ~/.agents/skills
 
 ## Notes
 - One clone, many views. Never copy the repo per agent; link or mount it.

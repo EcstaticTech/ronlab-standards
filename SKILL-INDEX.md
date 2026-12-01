@@ -18,13 +18,17 @@ that month. Untriggered entries cost nothing and are left alone.
 
 ## Index
 
+Antigravity skips entries that duplicate built-in slash commands (`/grill-me`, `/plan`);
+keep those rows for other CLI or IDE harnesses.
+
 | Skill | Upstream | Suggest when |
 | --- | --- | --- |
-| `unslop` | https://github.com/heydamir/unslop | A public page or deliverable is about to ship; run the design and copy audit passes. |
+| `unslop-ui` (adopted: `skills/unslop-ui/`, CC BY 4.0) | https://github.com/heydamir/unslop | A public page or deliverable is about to ship; run the design and copy audit passes. |
+| `unslop-prose` (pointer only, MIT; multi-file upstream) | https://github.com/theclaymethod/unslop | Deep prose de-slop audit beyond `STYLE-WRITING.md`; not adopted standalone because `SKILL.md` routes to `references/`. |
 | `interview-me` | (catalog: agentic-awesome-skills) | Starting a client project and need to extract requirements the brief did not state. |
 | `doubt-driven-development` | (catalog: agentic-awesome-skills) | An agent is overconfident about a risky change; force explicit failure-mode enumeration first. |
-| `spec` / `plan` / `build` / `test` / `review` / `ship` | https://github.com/addyosmani/agent-skills | Any feature lifecycle step on a project without its own skill; adopt individually as each repeats. |
-| `grilling questions` | https://github.com/mattpocock/skills | Requirements are vague and the defer rule would fire more than twice in one session. |
+| `spec` / `plan` / `build` / `test` / `review` / `ship` | https://github.com/addyosmani/agent-skills | Any feature lifecycle step on a project without its own skill; adopt individually as each repeats (Antigravity: skip `plan`, use `/plan`). |
+| `grilling questions` | https://github.com/mattpocock/skills | Requirements are vague and the defer rule would fire more than twice in one session (Antigravity: use built-in `/grill-me`). |
 | `shared glossary` | https://github.com/mattpocock/skills | A new project starts; seed its AGENTS.md pointers from this repo's GLOSSARY.md. |
 | `tdd discipline` | https://github.com/mattpocock/skills | A bug fix or core-logic change is about to land without a failing test first. |
 | `architecture decay check` | https://github.com/mattpocock/skills | A repo gains its third nested helper layer or duplicated logic block. |
