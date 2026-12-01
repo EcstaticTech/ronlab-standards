@@ -22,7 +22,11 @@ The generic blue-purple gradient is banned everywhere, including images.
 These tokens are mandatory on `ronlab.site` and `docs` pages. For `app` pages, they act
 as defaults unless the project `AGENTS.md` declares `Theme: custom`. A custom theme
 still requires explicit declared CSS variables (palette, fonts, spacing) — no unguided
-Tailwind defaults.
+Tailwind defaults. For `Theme: custom` web interfaces, prefer the OKLCH CSS-variable
+system from [whosajid/UI-Colors](https://github.com/whosajid/UI-Colors) (MIT): `--hue` /
+`--chroma` controls driving `--bg-dark`, `--bg`, `--bg-light`, `--text`, `--text-muted`,
+`--border`, `--border-muted`, `--primary`, `--secondary`, and semantic alert tokens
+(`--danger`, `--warning`, `--success`, `--info`).
 
 ## 2. Required structural sections
 

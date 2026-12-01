@@ -14,7 +14,7 @@ versioning follows [Semantic Versioning](https://semver.org/).
 - Antigravity skill path examples (`~/.gemini/antigravity/skills`, `.agents/skills/`) in `LOCAL.md.example`.
 
 ### Changed
-- `STYLE-DESIGN.md`: scope v2.1.0 tokens and 4 sections as defaults for `app` pages; mark `ronlab.site` personal-first and `dev.ronlab.site` formal-first; default new slugs to `lowercase-hyphen` while preserving legacy camelCase/lowercase names; fix companion file links to `design/styles.css` and `design/styleguide.html`.
+- `STYLE-DESIGN.md`: scope v2.1.0 tokens and 4 sections as defaults for `app` pages; add `whosajid/UI-Colors` (MIT) OKLCH CSS-variable system as the preferred `Theme: custom` palette pattern; mark `ronlab.site` personal-first and `dev.ronlab.site` formal-first; default new slugs to `lowercase-hyphen` while preserving legacy camelCase/lowercase names; fix companion file links to `design/styles.css` and `design/styleguide.html`.
 - `STYLE-WRITING.md`: add one-line surface note distinguishing `ronlab.site` (personal-first, brand rules apply) from `dev.ronlab.site` and GitHub (formal-first).
 - `AGENTS.md` and `TRIAGE.md`: route worker ambiguities to manager agents for batched resolution; only the manager writes to `Open questions`.
 - `template/AGENTS.md`: scope relative-path rules to GitHub Pages (`dev.ronlab.site/<slug>/`) only.
